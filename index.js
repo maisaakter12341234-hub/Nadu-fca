@@ -1,24 +1,23 @@
-const fs = require("fs");
-const path = require("path");
 
-const commands = new Map();
+const express = require("express");
 
-function loadCommands() {
-  const files = fs.readdirSync(__dirname)
-    .filter(file => file.endsWith(".js") && file !== "index.js");
+const app = express();
+app.use(express.json());
 
-  for (const file of files) {
-    const command = require(path.join(__dirname, file));
+const PORT = process.env.PORT || 3000;
 
-    if (command.name && typeof command.execute === "function") {
-      commands.set(command.name, command);
-    }
-  }
+app.get("/", (req, res) => {
+  res.json({
+    name: "nadim-fca",
+    version: "1.0.0",
+    status: "running"
+  });
+});
 
-  console.log(`Loaded ${commands.size} commands`);
-}
+app.get("/health", (req, res) => {
+  res.json({ status: "ok" });
+});
 
-module.exports = {
-  commands,
-  loadCommands
-};
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`nadim-fca running on port ${PORT}`);
+});
