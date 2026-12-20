@@ -1,9 +1,41 @@
 {
-  "name": "NADIM-FCA",
-  "version": "1.0.0",
-  "prefix": ".",
-  "admin": [],
-  "port": 3000,
-  "platform": "messenger",
-  "mode": "official-api"
+  "BOT_NAME": "NADIM BOT",
+  "BOT_VERSION": "1.0.0",
+  "BOT_AUTHOR": "NADIM",
+  "BOT_DESCRIPTION": "NADIM Messenger Bot",
+
+  "PREFIX": "!",
+"PREFIX_MODE": "single",
+"ALT_PREFIX": []
+  "ADMINBOT": [61597458226020],
+  "OWNER": [61597458226020],
+
+  "LANGUAGE": "en",
+  "TIMEZONE": "Asia/Dhaka",
+
+  "BOT_MODE": "private",
+  "MAINTENANCE": false,
+
+  "COMMANDS": true,
+  "EVENTS": true,
+
+  "ANTI_SPAM": true,
+  "AUTO_REPLY": true,
+  "WELCOME": true,
+  "GOODBYE": true,
+
+  "LOGGING": true,
+  "DATABASE": {
+    "ENABLED": false,
+    "TYPE": "json"
+  },
+
+  "PERMISSION": {
+    "ADMIN_ONLY": false,
+    "OWNER_ONLY": false
+  },
+
+  "API": {
+    "ENABLED": false
+  }
 }
