@@ -1,7 +1,7 @@
 {
   "name": "nadim-fca",
   "version": "1.0.0",
-  "description": "Nadim Private Messenger API Bot",
+  "description": "NADIM-FCA Library",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
