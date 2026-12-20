@@ -1,0 +1,12 @@
+{
+  "name": "nadim-fca",
+  "version": "1.0.0",
+  "description": "Nadim Private Messenger API Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
